@@ -1,0 +1,75 @@
+body{
+    background-color: cadetblue;
+    padding: 30px;
+    font-family:cursive;
+}
+
+.photo{
+    float: right;
+    border-radius: 150px;
+    box-shadow: 5px 10px 15px black;
+}
+.first{
+    background-color: rgb(68, 111, 123);
+    color: white;
+    text-align: center;
+    padding: 50px;
+    margin-top: 15px;
+}
+
+.inside{
+    margin-left: 100px;
+}
+
+
+.second{
+    background-color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.third{
+    background-color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.fourth{
+background-color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.five{
+    background-color: gray;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.red{
+    color: rgb(255, 0, 30);
+}
+
+.nav{
+    background-color: white;
+    padding: 20px;
+    display: flex;
+   justify-content: space-around;
+}
+
+
+.nav-link{
+   text-decoration: none;
+   color: rgb(85, 111, 159);
+   background: rgb(165, 231, 212);
+   padding: 10px;
+   border-radius: 25px;
+}
+
+.nav-link:hover{
+    color: bisque;
+}
