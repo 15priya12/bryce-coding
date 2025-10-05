@@ -68,8 +68,17 @@ background-color: white;
    background: rgb(165, 231, 212);
    padding: 10px;
    border-radius: 25px;
+   display: inline-block;
+    transition: transform 0.2s ease-in-out;
 }
 
 .nav-link:hover{
     color: bisque;
+    transform: translateY(-5px);      /* makes it "pop" */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* subtle shadow */
+}
+
+
+.photo:hover{
+    transform: translateY(-15px);
 }

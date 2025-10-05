@@ -1,0 +1,14 @@
+.candy-bar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: pink;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.candy {
+  background: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
